@@ -26,7 +26,7 @@
         "@cbnsndwch/ghl-app-contracts": "workspace:*",
         "@nestjs/common": "^11.1.8",
         "@nestjs/config": "^4.0.2",
-        "@nestjs/core": "^11.1.8",
+        "@nestjs/core": "^11.1.14",
         "@nestjs/mongoose": "^11.0.3",
         "@nestjs/platform-express": "^11.1.8",
         "@nestjs/serve-static": "^5.0.4",
